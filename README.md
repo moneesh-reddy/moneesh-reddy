@@ -13,5 +13,6 @@ I lead reporting and analytics work in Canadian financial services. I spend most
   - **[Gajok Korean](https://gajok-korean.famelessda.workers.dev)**: speaking, reading and writing Hangul in short lessons, with speech checks that tolerate accents, finger-traced writing practice and games.
   - **[Gajok Chess](https://gajok-chess.famelessda.workers.dev)** (in progress): lessons from how the pieces move through notation, tactics and openings, plus games against a home-built chess engine at several strengths and a scoresheet mode for practising notation. Stronger bots and harder puzzles for experienced players are next.
   - **[Gajok Piano](https://gajok-piano.famelessda.workers.dev)** (in progress): 39 lessons and a songbook, with a microphone mode that listens to a real piano.
+  - **[Gajok Brain](https://gajok-brain.famelessda.workers.dev)**: a full Sudoku course from tiny 4×4 grids to X-wings and swordfish, with worked examples and step-by-step hints, plus logic grid puzzles, picture logic (nonograms), memory tricks and quick brain games.
 
 📍 Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/moneesh-reddy/)
