@@ -28,7 +28,8 @@ A family of learning apps I'm building with AI for my son and me. **[Gajok Learn
 
 *Languages*
 - **[Gajok English](https://gajok-english.famelessda.workers.dev)**: read and spell, from phonics to stories, with word power for grown-ups.
+- **[Gajok French](https://gajok-french.famelessda.workers.dev)**: Canadian French for kids and grown-ups, from first words to grammar, with speaking practice, Québec voices and "In Québec" notes.
 - **[Gajok Korean](https://gajok-korean.famelessda.workers.dev)**: speaking, reading and writing Hangul in short lessons, with speech checks that tolerate accents and finger-traced writing practice.
-- **Coming soon:** French and Spanish.
+- **Coming soon:** Spanish.
 
 📍 Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/moneesh-reddy/)
