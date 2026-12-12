@@ -15,7 +15,7 @@ A family of learning apps I'm building with AI for my son and me. **[Gajok Learn
 
 *Maths & logic*
 - **[Gajok Math](https://gajok-math.famelessda.workers.dev)**: more than 50 skills in 8 sections for any age, from kids learning to count to adults keeping sharp, with a placement test, a 2-minute daily Brain Workout, statistics and real-life money sections, and a report card for parents.
-- **[Gajok Brain](https://gajok-brain.famelessda.workers.dev)**: a full Sudoku course from tiny 4×4 grids to X-wings and swordfish, with worked examples and step-by-step hints, plus logic grid puzzles, picture logic (nonograms), memory tricks and quick brain games.
+- **[Gajok Brain](https://gajok-brain.famelessda.workers.dev)**: a full Sudoku course from tiny 4×4 grids to X-wings and swordfish, with worked examples and step-by-step hints, plus logic grid puzzles, picture logic (nonograms), memory tricks and quick brain games. Menus are also available in French and Spanish.
 
 *Strategy*
 - **[Gajok Chess](https://gajok-chess.famelessda.workers.dev)**: lessons from how the pieces move through notation, tactics and openings, plus games against a home-built chess engine at several strengths and a scoresheet mode for practising notation.
@@ -27,7 +27,9 @@ A family of learning apps I'm building with AI for my son and me. **[Gajok Learn
 - **[Gajok Piano](https://gajok-piano.famelessda.workers.dev)** (in progress): lessons and a songbook, with a microphone mode that listens to a real piano.
 
 *Languages*
+- **[Gajok English](https://gajok-english.famelessda.workers.dev)**: read and spell, from phonics to stories, with word power for grown-ups.
+- **[Gajok French](https://gajok-french.famelessda.workers.dev)**: Canadian French for kids and grown-ups, from first words to grammar, with speaking practice, Québec voices and "In Québec" notes.
 - **[Gajok Korean](https://gajok-korean.famelessda.workers.dev)**: speaking, reading and writing Hangul in short lessons, with speech checks that tolerate accents and finger-traced writing practice.
-- **Coming soon:** French, Spanish and English.
+- **Coming soon:** Spanish.
 
 📍 Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/moneesh-reddy/)
