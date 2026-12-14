@@ -21,6 +21,7 @@ A family of learning apps I'm building with AI for my son and me, all at **[gajo
 - **[Gajok English](https://gajoklearning.com/english/)**: read and spell, from phonics to stories, with natural recorded voices and word power for grown-ups.
 - **[Gajok French](https://gajoklearning.com/french/)**: Canadian French for kids and grown-ups, from first words to grammar, with speaking practice, natural recorded Québec voices and "In Québec" notes.
 - **[Gajok Spanish](https://gajoklearning.com/spanish/)**: Latin American Spanish for kids and grown-ups, from first words to grammar, with speaking practice, natural recorded voices and "Around the world" notes on how words change from Mexico to Spain.
+- **[Gajok Mandarin](https://gajoklearning.com/mandarin/)** (new): Mandarin Chinese for kids and grown-ups, with pinyin above every character, tone practice and a Tone Detective game, speaking checks that listen for tones, and natural recorded voices.
 - **[Gajok Korean](https://gajoklearning.com/korean/)**: speaking, reading and writing Hangul in short lessons, with natural recorded voices, speech checks that tolerate accents and finger-traced writing practice.
 
 *Geography & space*
