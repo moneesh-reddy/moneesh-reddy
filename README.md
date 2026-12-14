@@ -15,7 +15,7 @@ A family of learning apps I'm building with AI for my son and me, all at **[gajo
 
 *Maths & logic*
 - **[Gajok Math](https://gajoklearning.com/math/)**: more than 50 skills in 8 sections for any age, from kids learning to count to adults keeping sharp, with a placement test, a 2-minute daily Brain Workout, statistics and real-life money sections, and a report card for parents.
-- **[Gajok Brain](https://gajoklearning.com/brain/)**: a full Sudoku course from tiny 4×4 grids to X-wings and swordfish, with worked examples and step-by-step hints, plus logic grid puzzles, picture logic (nonograms), memory tricks and quick brain games.
+- **[Gajok Brain](https://gajoklearning.com/brain/)**: a full Sudoku course from tiny 4×4 grids to X-wings and swordfish, with worked examples and step-by-step hints, plus logic grid puzzles, picture logic (nonograms), memory tricks and a games shelf with crosswords, word search, spot the difference, hangman and a family quiz where every answer is explained.
 
 *Languages*
 - **[Gajok English](https://gajoklearning.com/english/)**: read and spell, from phonics to stories, with natural recorded voices and word power for grown-ups.
@@ -24,13 +24,14 @@ A family of learning apps I'm building with AI for my son and me, all at **[gajo
 - **[Gajok Korean](https://gajoklearning.com/korean/)**: speaking, reading and writing Hangul in short lessons, with natural recorded voices, speech checks that tolerate accents and finger-traced writing practice.
 
 *Geography & space*
-- **[Gajok World](https://gajoklearning.com/world/)** (new): countries, capitals, flags and maps on an interactive world map, then the planets, stars and space, with map and flag games.
+- **[Gajok World](https://gajoklearning.com/world/)** (new): countries, capitals, flags and maps on an interactive world map, then the planets, stars and space, with map and flag games and a Country quest (find, spell and name countries, flags, capitals and shapes for any continent or the whole world, from Easy to Expert).
 
 *Strategy*
 - **[Gajok Chess](https://gajoklearning.com/chess/)**: lessons from how the pieces move through notation, tactics and openings, plus games against a home-built chess engine at several strengths and a scoresheet mode for practising notation.
 
 *Coding*
 - **[Gajok Code](https://gajoklearning.com/code/)**: learning to code, from robot puzzles that teach sequences, loops and if-statements to real Python running in the browser, with a tablet-friendly editor, and ending with a project to build a Sudoku solver.
+- **[Gajok Python](https://gajoklearning.com/python/)** (new): an A to Z Python course for grown-ups, from first steps through strings, decisions and loops so far, with every answer explained, a daily coding kata with alternative solutions, and a playground that traces code line by line.
 
 *Music*
 - **[Gajok Piano](https://gajoklearning.com/piano/)** (in progress): lessons and a songbook with real piano sounds, big keys for phones, and a microphone mode that listens to a real piano.
