@@ -11,9 +11,9 @@ I lead reporting and analytics work in Canadian financial services. I spend most
 
 <img src="assets/gajok-logo.png" alt="Gajok Learning logo" width="32" align="absmiddle"> **Gajok Learning**
 
-A family of 12 learning apps I'm building with AI for my son and me, all at **[gajoklearning.com](https://gajoklearning.com)**. The home page is the front door: try a lesson before signing up, then one sign-in opens every app, with your own apps first (each showing its streak and this week), a family weekly quest, an "Up next" lesson for each learner, a weekly summary for parents and printable report cards. Every app installs on a phone or tablet, syncs progress across devices, explains answers, follows the home's Light/Dark and reading-voice choices, and ends lessons with games. Menus come in English, French, Spanish, Korean, Hindi and Tamil, with Mandarin and Arabic in testing. Merging to GitHub deploys each one to Cloudflare automatically.
+A family of 13 learning apps I'm building with AI for my son and me, all at **[gajoklearning.com](https://gajoklearning.com)**. The home page is the front door: try a lesson before signing up, then one sign-in opens every app, with your own apps first (each showing its streak and this week), a family weekly quest, an "Up next" lesson for each learner, a weekly summary for parents and printable report cards. Every app installs on a phone or tablet, syncs progress across devices, explains answers, follows the home's Light/Dark and reading-voice choices, and ends lessons with games. Menus come in English, French, Spanish, Korean, Hindi and Tamil, with Mandarin and Arabic in testing. Merging to GitHub deploys each one to Cloudflare automatically.
 
-**Latest:** all 12 apps now share one look that fills the screen, with bigger text and buttons in kid mode, a drawn picture on every app tile, game tiles that show each game in action, and colourful lesson section cards with progress and the next lesson. They also open faster on a weak mobile signal, run only their own scripts (strict security headers on every page), and Android testers can sign up at [gajoklearning.com/test](https://gajoklearning.com/test). Gajok Brain is now called Gajok Puzzles, with the new Mahjong Tiles game.
+**Latest:** Gajok Science is the newest app, covering the human body and animals. Gajok World has a new step-by-step start (Countries, Capitals or Flags, then how to play) with a fun fact after every answer, the Android app has a daily reminder and tells you when an update is ready, and Android testers can sign up at [gajoklearning.com/test](https://gajoklearning.com/test).
 
 *Maths & logic*
 - <img src="assets/apps/math.png" alt="" width="20" align="absmiddle"> **[Gajok Math](https://gajoklearning.com/math/)**: more than 50 skills in 8 sections for any age, from kids learning to count to adults keeping sharp, with a placement test, a 2-minute daily Brain Workout, statistics and real-life money sections, and a report card for parents.
@@ -30,6 +30,9 @@ English, French, Spanish and Mandarin are built from one shared language engine,
 
 *Strategy*
 - <img src="assets/apps/chess.png" alt="" width="20" align="absmiddle"> **[Gajok Chess](https://gajoklearning.com/chess/)**: lessons from how the pieces move through notation, tactics and openings, plus games against a home-built chess engine at several strengths and a scoresheet mode for practising notation.
+
+*Science*
+- <img src="assets/apps/science.png" alt="" width="20" align="absmiddle"> **[Gajok Science](https://gajoklearning.com/science/)**: the human body and animals, from bones, muscles and organs to animal groups.
 
 *Coding*
 - <img src="assets/apps/code.png" alt="" width="20" align="absmiddle"> **[Gajok Code](https://gajoklearning.com/code/)**: learning to code, from robot puzzles that teach sequences, loops and if-statements to real Python running in the browser, with a tablet-friendly editor, and ending with a project to build a Sudoku solver.
