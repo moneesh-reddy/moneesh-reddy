@@ -11,9 +11,9 @@ I lead reporting and analytics work in Canadian financial services. I spend most
 
 <img src="assets/gajok-logo.png" alt="Gajok Learning logo" width="32" align="absmiddle"> **Gajok Learning**
 
-A family of 13 learning apps I'm building with AI for my son and me, all at **[gajoklearning.com](https://gajoklearning.com)**. The home page is the front door: try a lesson before signing up, then one sign-in opens every app, with your own apps first (each showing its streak and this week), a family weekly quest, an "Up next" lesson for each learner, a weekly summary for parents and printable report cards. Every app installs on a phone or tablet, syncs progress across devices, explains answers, follows the home's Light/Dark and reading-voice choices, and ends lessons with games. Menus come in English, French, Spanish, Korean, Hindi and Tamil, with Mandarin and Arabic in testing. Merging to GitHub deploys each one to Cloudflare automatically.
+A family of 15 learning apps I'm building with AI for my son and me, all at **[gajoklearning.com](https://gajoklearning.com)**. The home page is the front door: try a lesson before signing up, then one sign-in opens every app, with your own apps first (each showing its streak and this week), a family weekly quest, an "Up next" lesson for each learner, a weekly summary for parents and printable report cards. Every app installs on a phone or tablet, syncs progress across devices, explains answers, follows the home's Light/Dark and reading-voice choices, and ends lessons with games. Menus come in English, French, Spanish, Korean, Hindi and Tamil, with Mandarin and Arabic in testing. Merging to GitHub deploys each one to Cloudflare automatically.
 
-**Latest:** Gajok Science is the newest app, covering the human body and animals. Gajok World has a new step-by-step start (Countries, Capitals or Flags, then how to play) with a fun fact after every answer, the Android app has a daily reminder and tells you when an update is ready, and Android testers can sign up at [gajoklearning.com/test](https://gajoklearning.com/test).
+**Latest:** two new apps. Gajok Typing teaches touch typing five minutes a day, starting from the home keys F and J, and Gajok Portuguese teaches the Portuguese of Brazil or Portugal, picked in Settings, with the same lessons for both. The home page now has a For you row matched to each child's school grade and a weekly Family quiz night (kids against grown-ups on one device).
 
 *Maths & logic*
 - <img src="assets/apps/math.png" alt="" width="20" align="absmiddle"> **[Gajok Math](https://gajoklearning.com/math/)**: more than 50 skills in 8 sections for any age, from kids learning to count to adults keeping sharp, with a placement test, a 2-minute daily Brain Workout, statistics and real-life money sections, and a report card for parents.
@@ -25,8 +25,9 @@ A family of 13 learning apps I'm building with AI for my son and me, all at **[g
 - <img src="assets/apps/spanish.png" alt="" width="20" align="absmiddle"> **[Gajok Spanish](https://gajoklearning.com/spanish/)**: Latin American Spanish for kids and grown-ups, from first words to grammar, with speaking practice, natural recorded voices and "Around the world" notes on how words change from Mexico to Spain.
 - <img src="assets/apps/korean.png" alt="" width="20" align="absmiddle"> **[Gajok Korean](https://gajoklearning.com/korean/)**: speaking, reading and writing Hangul in short lessons, with natural recorded voices, speech checks that tolerate accents and finger-traced writing practice.
 - <img src="assets/apps/mandarin.png" alt="" width="20" align="absmiddle"> **[Gajok Mandarin](https://gajoklearning.com/mandarin/)**: Mandarin Chinese for kids and grown-ups, with pinyin above every character, tone practice and a Tone Detective game, speaking checks that listen for tones, and natural recorded voices.
+- <img src="assets/apps/portuguese.png" alt="" width="20" align="absmiddle"> **[Gajok Portuguese](https://gajoklearning.com/portuguese/)**: Portuguese for kids and grown-ups, from first words to everyday grammar, with a Brazil or Portugal choice in Settings, speaking checks and role-play conversations.
 
-English, French, Spanish and Mandarin are built from one shared language engine, so a fix or new feature lands in all four at once.
+English, French, Spanish, Mandarin and Portuguese are built from one shared language engine, so a fix or new feature lands in all five at once.
 
 *Strategy*
 - <img src="assets/apps/chess.png" alt="" width="20" align="absmiddle"> **[Gajok Chess](https://gajoklearning.com/chess/)**: lessons from how the pieces move through notation, tactics and openings, plus games against a home-built chess engine at several strengths and a scoresheet mode for practising notation.
@@ -34,7 +35,8 @@ English, French, Spanish and Mandarin are built from one shared language engine,
 *Science*
 - <img src="assets/apps/science.png" alt="" width="20" align="absmiddle"> **[Gajok Science](https://gajoklearning.com/science/)**: the human body and animals, from bones, muscles and organs to animal groups.
 
-*Coding*
+*Coding & typing*
+- <img src="assets/apps/typing.png" alt="" width="20" align="absmiddle"> **[Gajok Typing](https://gajoklearning.com/typing/)**: touch typing five minutes a day, from the home row to numbers and punctuation, with a finger guide for every key, a daily warm-up on your weakest keys, timed tests and typing games.
 - <img src="assets/apps/code.png" alt="" width="20" align="absmiddle"> **[Gajok Code](https://gajoklearning.com/code/)**: learning to code, from robot puzzles that teach sequences, loops and if-statements to real Python running in the browser, with a tablet-friendly editor, and ending with a project to build a Sudoku solver.
 - <img src="assets/apps/python.png" alt="" width="20" align="absmiddle"> **[Gajok Python](https://gajoklearning.com/python/)**: an A to Z Python course for grown-ups, from first steps through strings, decisions and loops so far, with every answer explained, a daily coding kata with alternative solutions, and a playground that traces code line by line.
 
