@@ -11,9 +11,9 @@ I lead reporting and analytics work in Canadian financial services. I spend most
 
 <img src="assets/gajok-logo.png" alt="Gajok Learning logo" width="32" align="absmiddle"> **Gajok Learning**
 
-A family of 16 learning apps I'm building with AI for my son and me, all at **[gajoklearning.com](https://gajoklearning.com)**. The home page is the front door: try a lesson before signing up, then one sign-in opens every app, with your own apps first (each showing its streak and this week), a family weekly quest, an "Up next" lesson for each learner, a weekly summary for parents and printable report cards. Every app installs on a phone or tablet, syncs progress across devices, explains answers, follows the home's Light/Dark and reading-voice choices, and ends lessons with games. Menus come in English, French, Spanish, Korean, Hindi and Tamil, with Mandarin and Arabic in testing. Merging to GitHub deploys each one to Cloudflare automatically.
+A family of 21 learning apps I'm building with AI for my son and me, all at **[gajoklearning.com](https://gajoklearning.com)**. The home page is the front door: try a lesson before signing up, then one sign-in opens every app, with your own apps first (each showing its streak and this week), a family weekly quest, an "Up next" lesson for each learner, a weekly summary for parents and printable report cards. Every app installs on a phone or tablet, syncs progress across devices, explains answers, follows the home's Light/Dark and reading-voice choices, and ends lessons with games. Menus come in English, French, Spanish, Korean, Hindi and Tamil, with Mandarin and Arabic in testing. Merging to GitHub deploys each one to Cloudflare automatically.
 
-**Latest:** Gajok Japanese is the newest app: hiragana, katakana, first words and kanji, with readings above every character. The home page was tidied after a design review: each learner's plan comes first, and the languages have their own group. Recent additions include Gajok Typing, Gajok Portuguese, a For you row matched to each child's school grade and a weekly Family quiz night.
+**Latest:** Four new apps: Gajok History (ages, famous people, great builds and inventions), Gajok Web (build websites with HTML, CSS and JavaScript in a live preview), Gajok SQL (a grown-up SQL course with real queries running on your device) and Gajok Go (learn and play Go on small boards). Gajok Arabic joined the languages, and Gajok Chess now has four more board games. Recent additions include Gajok Japanese, Typing, Portuguese, a For you row matched to each child's school grade and a weekly Family quiz night.
 
 *Maths & logic*
 - <img src="assets/apps/math.png" alt="" width="20" align="absmiddle"> **[Gajok Math](https://gajoklearning.com/math/)**: more than 50 skills in 8 sections for any age, from kids learning to count to adults keeping sharp, with a placement test, a 2-minute daily Brain Workout, statistics and real-life money sections, and a report card for parents.
@@ -27,11 +27,13 @@ A family of 16 learning apps I'm building with AI for my son and me, all at **[g
 - <img src="assets/apps/japanese.png" alt="" width="20" align="absmiddle"> **[Gajok Japanese](https://gajoklearning.com/japanese/)**: Japanese for kids and grown-ups, from hiragana and katakana to first words, 48 kanji and everyday grammar, with readings above every character and speaking checks.
 - <img src="assets/apps/mandarin.png" alt="" width="20" align="absmiddle"> **[Gajok Mandarin](https://gajoklearning.com/mandarin/)**: Mandarin Chinese for kids and grown-ups, with pinyin above every character, tone practice and a Tone Detective game, speaking checks that listen for tones, and natural recorded voices.
 - <img src="assets/apps/portuguese.png" alt="" width="20" align="absmiddle"> **[Gajok Portuguese](https://gajoklearning.com/portuguese/)**: Portuguese for kids and grown-ups, from first words to everyday grammar, with a Brazil or Portugal choice in Settings, speaking checks and role-play conversations.
+- <img src="assets/apps/arabic.png" alt="" width="20" align="absmiddle"> **[Gajok Arabic](https://gajoklearning.com/arabic/)**: Modern Standard Arabic for grown-ups and older kids, read right to left, from the letters and their joined shapes to first words and sentences, with the sounds in our letters above every word.
 
-English, French, Spanish, Mandarin, Portuguese and Japanese are built from one shared language engine, so a fix or new feature lands in all six at once.
+English, French, Spanish, Mandarin, Portuguese, Japanese and Arabic are built from one shared language engine, so a fix or new feature lands in all seven at once.
 
 *Strategy*
-- <img src="assets/apps/chess.png" alt="" width="20" align="absmiddle"> **[Gajok Chess](https://gajoklearning.com/chess/)**: lessons from how the pieces move through notation, tactics and openings, plus games against a home-built chess engine at several strengths and a scoresheet mode for practising notation.
+- <img src="assets/apps/chess.png" alt="" width="20" align="absmiddle"> **[Gajok Chess](https://gajoklearning.com/chess/)**: lessons from how the pieces move through notation, tactics and openings, real-game puzzles, and games against a home-built chess engine at several strengths, plus Checkers, Four in a Row, Reversi and Dots and Boxes against the computer or each other.
+- <img src="assets/apps/go.png" alt="" width="20" align="absmiddle"> **[Gajok Go](https://gajoklearning.com/go/)**: learn and play Go on 5×5 to 9×9 boards: capture stones, make two eyes, count territory, with six computer players or two players on one device.
 
 *Science*
 - <img src="assets/apps/science.png" alt="" width="20" align="absmiddle"> **[Gajok Science](https://gajoklearning.com/science/)**: the human body and animals, from bones, muscles and organs to animal groups.
@@ -39,12 +41,17 @@ English, French, Spanish, Mandarin, Portuguese and Japanese are built from one s
 *Coding & typing*
 - <img src="assets/apps/typing.png" alt="" width="20" align="absmiddle"> **[Gajok Typing](https://gajoklearning.com/typing/)**: touch typing five minutes a day, from the home row to numbers and punctuation, with a finger guide for every key, a daily warm-up on your weakest keys, timed tests and typing games.
 - <img src="assets/apps/code.png" alt="" width="20" align="absmiddle"> **[Gajok Code](https://gajoklearning.com/code/)**: learning to code, from robot puzzles that teach sequences, loops and if-statements to real Python running in the browser, with a tablet-friendly editor, and ending with a project to build a Sudoku solver.
+- <img src="assets/apps/web.png" alt="" width="20" align="absmiddle"> **[Gajok Web](https://gajoklearning.com/web/)**: build websites with HTML, CSS and JavaScript for kids and grown-ups, with a live preview of every change, daily challenges and a playground.
 - <img src="assets/apps/python.png" alt="" width="20" align="absmiddle"> **[Gajok Python](https://gajoklearning.com/python/)**: an A to Z Python course for grown-ups, from first steps through strings, decisions and loops so far, with every answer explained, a daily coding kata with alternative solutions, and a playground that traces code line by line.
+- <img src="assets/apps/sql.png" alt="" width="20" align="absmiddle"> **[Gajok SQL](https://gajoklearning.com/sql/)**: an A to Z SQL course for grown-ups, from your first SELECT to window functions, with real queries that run on your device, a step-by-step view of how a query runs, a daily query and a playground.
 
 *Music*
 - <img src="assets/apps/piano.png" alt="" width="20" align="absmiddle"> **[Gajok Piano](https://gajoklearning.com/piano/)**: lessons from finding the keys to reading music, rhythm, scales and chords, a songbook of 66 public-domain and original songs, a recorded grand piano sound, big keys for phones, and a microphone mode that listens to a real piano.
 
 *Geography & space*
 - <img src="assets/apps/world.png" alt="" width="20" align="absmiddle"> **[Gajok World](https://gajoklearning.com/world/)**: countries, capitals, flags and maps on an interactive world map, then the planets, stars and space, with map and flag games and a Country quest (find, spell and name countries, flags, capitals and shapes for any continent or the whole world, from Easy to Expert).
+
+*History*
+- <img src="assets/apps/history.png" alt="" width="20" align="absmiddle"> **[Gajok History](https://gajoklearning.com/history/)**: travel through time from the Stone Age to today: ages, famous people, great builds and inventions and major wars, with real pictures and links to open sources, for kids and grown-ups.
 
 📍 Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/moneesh-reddy/)
